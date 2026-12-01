@@ -1,0 +1,238 @@
+{
+ "A13": {
+  "top_cell": "adc_top",
+  "pads": 14,
+  "cells": 95,
+  "span": [
+   "BRK_W11_1",
+   "BRK_N03_5"
+  ],
+  "rails": [
+   {
+    "power": "VDD",
+    "ground": "VSS",
+    "slots": [
+     "W12",
+     "W13",
+     "W14",
+     "W15",
+     "W16",
+     "W17",
+     "W18",
+     "W19",
+     "W20",
+     "W21",
+     "W22",
+     "N01",
+     "N02",
+     "N03"
+    ]
+   }
+  ],
+  "terminals": 99,
+  "reached": 99,
+  "partly_reached": [],
+  "signal_terminals": 97,
+  "signal_reached": 97,
+  "power_terminals_reached": "2/2",
+  "labelled": 99,
+  "shorts": [],
+  "core_netlist": "adc_top/layout/refs/adc_top_ref.spice",
+  "gds_kb": 3028
+ },
+ "E03": {
+  "top_cell": "E03",
+  "pads": 7,
+  "cells": 47,
+  "span": [
+   "BRK_N06_1",
+   "BRK_N13_5"
+  ],
+  "rails": [
+   {
+    "power": "vdd",
+    "ground": "vss",
+    "slots": [
+     "N07",
+     "N08",
+     "N09",
+     "N10",
+     "N11",
+     "N12",
+     "N13"
+    ]
+   }
+  ],
+  "terminals": 22,
+  "reached": 22,
+  "partly_reached": [],
+  "signal_terminals": 20,
+  "signal_reached": 20,
+  "power_terminals_reached": "2/2",
+  "labelled": 22,
+  "shorts": [],
+  "core_netlist": "build/spice/E03_lvs.spice",
+  "gds_kb": 1875
+ },
+ "E02": {
+  "top_cell": "dbs_afe_top",
+  "pads": 20,
+  "cells": 131,
+  "span": [
+   "BRK_N13_1",
+   "BRK_E11_1"
+  ],
+  "rails": [
+   {
+    "power": "VDD",
+    "ground": "VSS",
+    "slots": [
+     "W12",
+     "W13",
+     "W14",
+     "W15",
+     "W16",
+     "W17",
+     "W18",
+     "W19",
+     "W20",
+     "W21",
+     "W22",
+     "N01",
+     "N02",
+     "N03",
+     "N04",
+     "N05",
+     "N06",
+     "N07",
+     "N08",
+     "N09"
+    ]
+   }
+  ],
+  "terminals": 37,
+  "reached": 37,
+  "partly_reached": [],
+  "signal_terminals": 35,
+  "signal_reached": 35,
+  "power_terminals_reached": "2/2",
+  "labelled": 37,
+  "shorts": [],
+  "core_netlist": "AFE/layout/lvs/dbs_afe_top.spice",
+  "gds_kb": 3975
+ },
+ "E01": {
+  "top_cell": "snn_top",
+  "pads": 21,
+  "cells": 137,
+  "span": [
+   "BRK_S10_5",
+   "BRK_W11_5"
+  ],
+  "rails": [
+   {
+    "power": "VDDA",
+    "ground": "VSSA",
+    "slots": [
+     "N07",
+     "N08",
+     "N09",
+     "N10"
+    ]
+   },
+   {
+    "power": "VDDD",
+    "ground": "VSSD",
+    "slots": [
+     "W12",
+     "W13",
+     "W14",
+     "W15",
+     "W16",
+     "W17",
+     "W18",
+     "W19",
+     "W20",
+     "W21",
+     "W22",
+     "N01",
+     "N02",
+     "N03",
+     "N04",
+     "N05",
+     "N06"
+    ]
+   }
+  ],
+  "terminals": 86,
+  "reached": 0,
+  "partly_reached": [
+   "N08 DVSS"
+  ],
+  "signal_terminals": 82,
+  "signal_reached": 0,
+  "power_terminals_reached": "0/4",
+  "labelled": 0,
+  "shorts": [
+   [
+    "Imon",
+    "VSSA"
+   ],
+   [
+    "VSSA",
+    "VT"
+   ],
+   [
+    "addr_PD[0]",
+    "data[1]"
+   ]
+  ],
+  "core_netlist": null,
+  "gds_kb": 6153
+ },
+ "D16": {
+  "top_cell": "rot_top",
+  "pads": 18,
+  "cells": 119,
+  "span": [
+   "BRK_E11_5",
+   "BRK_S15_1"
+  ],
+  "rails": [
+   {
+    "power": "VDD",
+    "ground": "VSS",
+    "slots": [
+     "W12",
+     "W13",
+     "W14",
+     "W15",
+     "W16",
+     "W17",
+     "W18",
+     "W19",
+     "W20",
+     "W21",
+     "W22",
+     "N01",
+     "N02",
+     "N03",
+     "N04",
+     "N05",
+     "N06",
+     "N07"
+    ]
+   }
+  ],
+  "terminals": 141,
+  "reached": 141,
+  "partly_reached": [],
+  "signal_terminals": 139,
+  "signal_reached": 139,
+  "power_terminals_reached": "2/2",
+  "labelled": 141,
+  "shorts": [],
+  "core_netlist": null,
+  "gds_kb": 5938
+ }
+}

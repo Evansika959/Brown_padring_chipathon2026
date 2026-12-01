@@ -1,0 +1,81 @@
+# Base chip for the class tapeout (Chip 13).
+# Block origins/sizes are generated from padring_chipathon2026/blocks.data so the
+# full-chip flow and the project-DEF flow use the same geometry.
+# (The example base_chip.yaml in chipathon2026-system/examples has stale EH2/EV2/CH2/CV2 sizes.)
+# A20 and CV7 are the chip 13 width-only block types (see chip13_blocks.patch for blocks.data).
+schema_version: 1
+
+chip:
+  name: chipathon2026_2935_v1
+  diearea_um: [0, 0, 2935, 2935]
+
+io_cells:
+  input_cmos: gf180mcu_fd_io__in_c
+  input_schmitt: gf180mcu_fd_io__in_s
+  bidirectional: gf180mcu_fd_io__bi_t
+  bidirectional_24ma: gf180mcu_fd_io__bi_24t
+  analog: gf180mcu_fd_io__asig_5p0
+  power: gf180mcu_fd_io__dvdd
+  ground: gf180mcu_fd_io__dvss
+
+block_variants:
+  EH:
+    origin_um: [350, 1475]
+    size_um: [605, 495]
+  EV:
+    origin_um: [965, 1980]
+    size_um: [495, 605]
+  EH2:
+    origin_um: [350, 965]
+    size_um: [605, 1005]
+  EV2:
+    origin_um: [965, 1980]
+    size_um: [1005, 605]
+  D:
+    origin_um: [350, 1980]
+    size_um: [605, 605]
+  CH:
+    origin_um: [350, 1475]
+    size_um: [1110, 495]
+  CH2:
+    origin_um: [350, 965]
+    size_um: [1110, 1005]
+  CV:
+    origin_um: [965, 1475]
+    size_um: [495, 1110]
+  CV2:
+    origin_um: [965, 1475]
+    size_um: [1005, 1110]
+  BV:
+    origin_um: [350, 1475]
+    size_um: [605, 1110]
+  BVE:
+    origin_um: [350, 965]
+    size_um: [605, 1620]
+  BH:
+    origin_um: [350, 1980]
+    size_um: [1110, 605]
+  BHE:
+    origin_um: [350, 1980]
+    size_um: [1620, 605]
+  A:
+    origin_um: [350, 1475]
+    size_um: [1110, 1110]
+  ACV:
+    origin_um: [350, 1475]
+    size_um: [1620, 1110]
+  ACH:
+    origin_um: [350, 965]
+    size_um: [1110, 1620]
+  ACE:
+    origin_um: [350, 965]
+    size_um: [1620, 1620]
+  ACE2:
+    origin_um: [350, 350]
+    size_um: [2235, 2235]
+  A20:
+    origin_um: [350, 1475]
+    size_um: [905, 1110]
+  CV7:
+    origin_um: [965, 1475]
+    size_um: [705, 1110]

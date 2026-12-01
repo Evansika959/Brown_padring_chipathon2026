@@ -1,0 +1,2354 @@
+{
+  "schema_version": 1,
+  "team_code": "chip13",
+  "design_name": "chip13_padring",
+  "pin_count": 80,
+  "pads": [
+    {
+      "pin_index": 11,
+      "pin_name": "BIT_6",
+      "top_pin_name": "A13_BIT_6",
+      "slot": "N01",
+      "instance": "N01",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "A13",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "S",
+      "pre_flip_bbox_dbu": [
+        61000,
+        447000,
+        76000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        61000,
+        447000,
+        76000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 12,
+      "pin_name": "BIT_7",
+      "top_pin_name": "A13_BIT_7",
+      "slot": "N02",
+      "instance": "N02",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "A13",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "S",
+      "pre_flip_bbox_dbu": [
+        81000,
+        447000,
+        96000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        81000,
+        447000,
+        96000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 13,
+      "pin_name": "VIN",
+      "top_pin_name": "A13_VIN",
+      "slot": "N03",
+      "instance": "N03",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "A13",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "secondary_esd": true,
+      "def_orientation": "S",
+      "pre_flip_bbox_dbu": [
+        101000,
+        447000,
+        116000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        101000,
+        447000,
+        116000,
+        517000
+      ]
+    },
+    {
+      "slot": "N04",
+      "instance": "N04",
+      "generated": true,
+      "cell": "gf180mcu_fd_io__asig_5p0"
+    },
+    {
+      "slot": "N05",
+      "instance": "N05",
+      "generated": true,
+      "cell": "gf180mcu_fd_io__asig_5p0"
+    },
+    {
+      "slot": "N06",
+      "instance": "N06",
+      "generated": true,
+      "cell": "gf180mcu_fd_io__asig_5p0"
+    },
+    {
+      "pin_index": 14,
+      "pin_name": "vss",
+      "top_pin_name": "E03_vss",
+      "slot": "N07",
+      "instance": "N07",
+      "io_type": "ground",
+      "cell": "gf180mcu_fd_io__dvss",
+      "team_code": "E03",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "S",
+      "pre_flip_bbox_dbu": [
+        181000,
+        447000,
+        196000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        181000,
+        447000,
+        196000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 15,
+      "pin_name": "reset_n",
+      "top_pin_name": "E03_reset_n",
+      "slot": "N08",
+      "instance": "N08",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "E03",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "S",
+      "pre_flip_bbox_dbu": [
+        201000,
+        447000,
+        216000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        201000,
+        447000,
+        216000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 16,
+      "pin_name": "clk",
+      "top_pin_name": "E03_clk",
+      "slot": "N09",
+      "instance": "N09",
+      "io_type": "input_schmitt",
+      "cell": "gf180mcu_fd_io__in_s",
+      "team_code": "E03",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "S",
+      "pre_flip_bbox_dbu": [
+        221000,
+        447000,
+        236000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        221000,
+        447000,
+        236000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 17,
+      "pin_name": "clk_fdbk",
+      "top_pin_name": "E03_clk_fdbk",
+      "slot": "N10",
+      "instance": "N10",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "E03",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "S",
+      "pre_flip_bbox_dbu": [
+        241000,
+        447000,
+        256000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        241000,
+        447000,
+        256000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 18,
+      "pin_name": "Tx",
+      "top_pin_name": "E03_Tx",
+      "slot": "N11",
+      "instance": "N11",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "E03",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "S",
+      "pre_flip_bbox_dbu": [
+        261000,
+        447000,
+        276000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        261000,
+        447000,
+        276000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 19,
+      "pin_name": "ANT",
+      "top_pin_name": "E03_ANT",
+      "slot": "N12",
+      "instance": "N12",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E03",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "S",
+      "pre_flip_bbox_dbu": [
+        281000,
+        447000,
+        296000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        281000,
+        447000,
+        296000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 20,
+      "pin_name": "vdd",
+      "top_pin_name": "E03_vdd",
+      "slot": "N13",
+      "instance": "N13",
+      "io_type": "power",
+      "cell": "gf180mcu_fd_io__dvdd",
+      "team_code": "E03",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "S",
+      "pre_flip_bbox_dbu": [
+        301000,
+        447000,
+        316000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        301000,
+        447000,
+        316000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 40,
+      "pin_name": "REC[3]",
+      "top_pin_name": "E02_REC[3]",
+      "slot": "N14",
+      "instance": "N14",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FS",
+      "pre_flip_bbox_dbu": [
+        336000,
+        447000,
+        351000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        336000,
+        447000,
+        351000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 39,
+      "pin_name": "IPG[3]",
+      "top_pin_name": "E02_IPG[3]",
+      "slot": "N15",
+      "instance": "N15",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FS",
+      "pre_flip_bbox_dbu": [
+        356000,
+        447000,
+        371000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        356000,
+        447000,
+        371000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 38,
+      "pin_name": "REF",
+      "top_pin_name": "E02_REF",
+      "slot": "N16",
+      "instance": "N16",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FS",
+      "pre_flip_bbox_dbu": [
+        376000,
+        447000,
+        391000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        376000,
+        447000,
+        391000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 37,
+      "pin_name": "IPG[1]",
+      "top_pin_name": "E02_IPG[1]",
+      "slot": "N17",
+      "instance": "N17",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FS",
+      "pre_flip_bbox_dbu": [
+        396000,
+        447000,
+        411000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        396000,
+        447000,
+        411000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 36,
+      "pin_name": "REC[1]",
+      "top_pin_name": "E02_REC[1]",
+      "slot": "N18",
+      "instance": "N18",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FS",
+      "pre_flip_bbox_dbu": [
+        416000,
+        447000,
+        431000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        416000,
+        447000,
+        431000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 35,
+      "pin_name": "E[1]",
+      "top_pin_name": "E02_E[1]",
+      "slot": "N19",
+      "instance": "N19",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FS",
+      "pre_flip_bbox_dbu": [
+        436000,
+        447000,
+        451000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        436000,
+        447000,
+        451000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 34,
+      "pin_name": "IPG[0]",
+      "top_pin_name": "E02_IPG[0]",
+      "slot": "N20",
+      "instance": "N20",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FS",
+      "pre_flip_bbox_dbu": [
+        456000,
+        447000,
+        471000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        456000,
+        447000,
+        471000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 33,
+      "pin_name": "REC[0]",
+      "top_pin_name": "E02_REC[0]",
+      "slot": "N21",
+      "instance": "N21",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FS",
+      "pre_flip_bbox_dbu": [
+        476000,
+        447000,
+        491000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        476000,
+        447000,
+        491000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 32,
+      "pin_name": "E[0]",
+      "top_pin_name": "E02_E[0]",
+      "slot": "N22",
+      "instance": "N22",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FS",
+      "pre_flip_bbox_dbu": [
+        496000,
+        447000,
+        511000,
+        517000
+      ],
+      "post_flip_bbox_dbu": [
+        496000,
+        447000,
+        511000,
+        517000
+      ]
+    },
+    {
+      "pin_index": 72,
+      "pin_name": "rst_ni",
+      "top_pin_name": "D16_rst_ni",
+      "slot": "E01",
+      "instance": "E01",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "W",
+      "pre_flip_bbox_dbu": [
+        447000,
+        76000,
+        517000,
+        91000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        76000,
+        517000,
+        91000
+      ]
+    },
+    {
+      "pin_index": 71,
+      "pin_name": "qspi_sclk_o",
+      "top_pin_name": "D16_qspi_sclk_o",
+      "slot": "E02",
+      "instance": "E02",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "W",
+      "pre_flip_bbox_dbu": [
+        447000,
+        96000,
+        517000,
+        111000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        96000,
+        517000,
+        111000
+      ]
+    },
+    {
+      "pin_index": 70,
+      "pin_name": "qspi_cs_n_o",
+      "top_pin_name": "D16_qspi_cs_n_o",
+      "slot": "E03",
+      "instance": "E03",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "W",
+      "pre_flip_bbox_dbu": [
+        447000,
+        116000,
+        517000,
+        131000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        116000,
+        517000,
+        131000
+      ]
+    },
+    {
+      "pin_index": 69,
+      "pin_name": "qspi_io_oe_o",
+      "top_pin_name": "D16_qspi_io_oe_o",
+      "slot": "E04",
+      "instance": "E04",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "W",
+      "pre_flip_bbox_dbu": [
+        447000,
+        136000,
+        517000,
+        151000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        136000,
+        517000,
+        151000
+      ]
+    },
+    {
+      "pin_index": 68,
+      "pin_name": "qspi_io_o[1]",
+      "top_pin_name": "D16_qspi_io_o[1]",
+      "slot": "E05",
+      "instance": "E05",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "W",
+      "pre_flip_bbox_dbu": [
+        447000,
+        156000,
+        517000,
+        171000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        156000,
+        517000,
+        171000
+      ]
+    },
+    {
+      "pin_index": 67,
+      "pin_name": "uart_tx_en_o",
+      "top_pin_name": "D16_uart_tx_en_o",
+      "slot": "E06",
+      "instance": "E06",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "W",
+      "pre_flip_bbox_dbu": [
+        447000,
+        176000,
+        517000,
+        191000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        176000,
+        517000,
+        191000
+      ]
+    },
+    {
+      "pin_index": 66,
+      "pin_name": "qspi_io_o[0]",
+      "top_pin_name": "D16_qspi_io_o[0]",
+      "slot": "E07",
+      "instance": "E07",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "W",
+      "pre_flip_bbox_dbu": [
+        447000,
+        196000,
+        517000,
+        211000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        196000,
+        517000,
+        211000
+      ]
+    },
+    {
+      "pin_index": 65,
+      "pin_name": "qspi_io_o[2]",
+      "top_pin_name": "D16_qspi_io_o[2]",
+      "slot": "E08",
+      "instance": "E08",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "W",
+      "pre_flip_bbox_dbu": [
+        447000,
+        216000,
+        517000,
+        231000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        216000,
+        517000,
+        231000
+      ]
+    },
+    {
+      "pin_index": 64,
+      "pin_name": "qspi_io_o[3]",
+      "top_pin_name": "D16_qspi_io_o[3]",
+      "slot": "E09",
+      "instance": "E09",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "W",
+      "pre_flip_bbox_dbu": [
+        447000,
+        236000,
+        517000,
+        251000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        236000,
+        517000,
+        251000
+      ]
+    },
+    {
+      "pin_index": 63,
+      "pin_name": "uart_tx_o",
+      "top_pin_name": "D16_uart_tx_o",
+      "slot": "E10",
+      "instance": "E10",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "W",
+      "pre_flip_bbox_dbu": [
+        447000,
+        256000,
+        517000,
+        271000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        256000,
+        517000,
+        271000
+      ]
+    },
+    {
+      "pin_index": 62,
+      "pin_name": "VDD",
+      "top_pin_name": "D16_VDD",
+      "slot": "E11",
+      "instance": "E11",
+      "io_type": "power",
+      "cell": "gf180mcu_fd_io__dvdd",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "W",
+      "pre_flip_bbox_dbu": [
+        447000,
+        276000,
+        517000,
+        291000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        276000,
+        517000,
+        291000
+      ]
+    },
+    {
+      "pin_index": 21,
+      "pin_name": "E[3]",
+      "top_pin_name": "E02_E[3]",
+      "slot": "E12",
+      "instance": "E12",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FE",
+      "pre_flip_bbox_dbu": [
+        447000,
+        281000,
+        517000,
+        296000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        281000,
+        517000,
+        296000
+      ]
+    },
+    {
+      "pin_index": 22,
+      "pin_name": "IPG[2]",
+      "top_pin_name": "E02_IPG[2]",
+      "slot": "E13",
+      "instance": "E13",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FE",
+      "pre_flip_bbox_dbu": [
+        447000,
+        301000,
+        517000,
+        316000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        301000,
+        517000,
+        316000
+      ]
+    },
+    {
+      "pin_index": 23,
+      "pin_name": "REC[2]",
+      "top_pin_name": "E02_REC[2]",
+      "slot": "E14",
+      "instance": "E14",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FE",
+      "pre_flip_bbox_dbu": [
+        447000,
+        321000,
+        517000,
+        336000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        321000,
+        517000,
+        336000
+      ]
+    },
+    {
+      "pin_index": 24,
+      "pin_name": "E[2]",
+      "top_pin_name": "E02_E[2]",
+      "slot": "E15",
+      "instance": "E15",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FE",
+      "pre_flip_bbox_dbu": [
+        447000,
+        341000,
+        517000,
+        356000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        341000,
+        517000,
+        356000
+      ]
+    },
+    {
+      "pin_index": 25,
+      "pin_name": "VSS",
+      "top_pin_name": "E02_VSS",
+      "slot": "E16",
+      "instance": "E16",
+      "io_type": "ground",
+      "cell": "gf180mcu_fd_io__dvss",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FE",
+      "pre_flip_bbox_dbu": [
+        447000,
+        361000,
+        517000,
+        376000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        361000,
+        517000,
+        376000
+      ]
+    },
+    {
+      "pin_index": 26,
+      "pin_name": "RSTN",
+      "top_pin_name": "E02_RSTN",
+      "slot": "E17",
+      "instance": "E17",
+      "io_type": "input_schmitt",
+      "cell": "gf180mcu_fd_io__in_s",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FE",
+      "pre_flip_bbox_dbu": [
+        447000,
+        381000,
+        517000,
+        396000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        381000,
+        517000,
+        396000
+      ]
+    },
+    {
+      "pin_index": 27,
+      "pin_name": "SCLK",
+      "top_pin_name": "E02_SCLK",
+      "slot": "E18",
+      "instance": "E18",
+      "io_type": "input_schmitt",
+      "cell": "gf180mcu_fd_io__in_s",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FE",
+      "pre_flip_bbox_dbu": [
+        447000,
+        401000,
+        517000,
+        416000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        401000,
+        517000,
+        416000
+      ]
+    },
+    {
+      "pin_index": 28,
+      "pin_name": "DIN",
+      "top_pin_name": "E02_DIN",
+      "slot": "E19",
+      "instance": "E19",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FE",
+      "pre_flip_bbox_dbu": [
+        447000,
+        421000,
+        517000,
+        436000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        421000,
+        517000,
+        436000
+      ]
+    },
+    {
+      "pin_index": 29,
+      "pin_name": "CS",
+      "top_pin_name": "E02_CS",
+      "slot": "E20",
+      "instance": "E20",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FE",
+      "pre_flip_bbox_dbu": [
+        447000,
+        441000,
+        517000,
+        456000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        441000,
+        517000,
+        456000
+      ]
+    },
+    {
+      "pin_index": 30,
+      "pin_name": "DOUT",
+      "top_pin_name": "E02_DOUT",
+      "slot": "E21",
+      "instance": "E21",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FE",
+      "pre_flip_bbox_dbu": [
+        447000,
+        461000,
+        517000,
+        476000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        461000,
+        517000,
+        476000
+      ]
+    },
+    {
+      "pin_index": 31,
+      "pin_name": "VDD",
+      "top_pin_name": "E02_VDD",
+      "slot": "E22",
+      "instance": "E22",
+      "io_type": "power",
+      "cell": "gf180mcu_fd_io__dvdd",
+      "team_code": "E02",
+      "quadrant": "NE",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FE",
+      "pre_flip_bbox_dbu": [
+        447000,
+        481000,
+        517000,
+        496000
+      ],
+      "post_flip_bbox_dbu": [
+        447000,
+        481000,
+        517000,
+        496000
+      ]
+    },
+    {
+      "pin_index": 52,
+      "pin_name": "addr[3]",
+      "top_pin_name": "E01_addr[3]",
+      "slot": "S01",
+      "instance": "S01",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FN",
+      "pre_flip_bbox_dbu": [
+        61000,
+        0,
+        76000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        61000,
+        0,
+        76000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 53,
+      "pin_name": "out[0]",
+      "top_pin_name": "E01_out[0]",
+      "slot": "S02",
+      "instance": "S02",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FN",
+      "pre_flip_bbox_dbu": [
+        81000,
+        0,
+        96000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        81000,
+        0,
+        96000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 54,
+      "pin_name": "out[1]",
+      "top_pin_name": "E01_out[1]",
+      "slot": "S03",
+      "instance": "S03",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FN",
+      "pre_flip_bbox_dbu": [
+        101000,
+        0,
+        116000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        101000,
+        0,
+        116000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 55,
+      "pin_name": "out[2]",
+      "top_pin_name": "E01_out[2]",
+      "slot": "S04",
+      "instance": "S04",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FN",
+      "pre_flip_bbox_dbu": [
+        121000,
+        0,
+        136000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        121000,
+        0,
+        136000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 56,
+      "pin_name": "out[3]",
+      "top_pin_name": "E01_out[3]",
+      "slot": "S05",
+      "instance": "S05",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FN",
+      "pre_flip_bbox_dbu": [
+        141000,
+        0,
+        156000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        141000,
+        0,
+        156000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 57,
+      "pin_name": "out[4]",
+      "top_pin_name": "E01_out[4]",
+      "slot": "S06",
+      "instance": "S06",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FN",
+      "pre_flip_bbox_dbu": [
+        161000,
+        0,
+        176000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        161000,
+        0,
+        176000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 58,
+      "pin_name": "VDDA",
+      "top_pin_name": "E01_VDDA",
+      "slot": "S07",
+      "instance": "S07",
+      "io_type": "power",
+      "cell": "gf180mcu_fd_io__dvdd",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FN",
+      "pre_flip_bbox_dbu": [
+        181000,
+        0,
+        196000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        181000,
+        0,
+        196000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 59,
+      "pin_name": "VSSA",
+      "top_pin_name": "E01_VSSA",
+      "slot": "S08",
+      "instance": "S08",
+      "io_type": "ground",
+      "cell": "gf180mcu_fd_io__dvss",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FN",
+      "pre_flip_bbox_dbu": [
+        201000,
+        0,
+        216000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        201000,
+        0,
+        216000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 60,
+      "pin_name": "Imon",
+      "top_pin_name": "E01_Imon",
+      "slot": "S09",
+      "instance": "S09",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FN",
+      "pre_flip_bbox_dbu": [
+        221000,
+        0,
+        236000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        221000,
+        0,
+        236000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 61,
+      "pin_name": "VT",
+      "top_pin_name": "E01_VT",
+      "slot": "S10",
+      "instance": "S10",
+      "io_type": "analog",
+      "cell": "gf180mcu_fd_io__asig_5p0",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FN",
+      "pre_flip_bbox_dbu": [
+        241000,
+        0,
+        256000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        241000,
+        0,
+        256000,
+        70000
+      ]
+    },
+    {
+      "slot": "S11",
+      "instance": "S11",
+      "generated": true,
+      "cell": "gf180mcu_fd_io__asig_5p0"
+    },
+    {
+      "slot": "S12",
+      "instance": "S12",
+      "generated": true,
+      "cell": "gf180mcu_fd_io__asig_5p0"
+    },
+    {
+      "slot": "S13",
+      "instance": "S13",
+      "generated": true,
+      "cell": "gf180mcu_fd_io__asig_5p0"
+    },
+    {
+      "slot": "S14",
+      "instance": "S14",
+      "generated": true,
+      "cell": "gf180mcu_fd_io__asig_5p0"
+    },
+    {
+      "slot": "S15",
+      "instance": "S15",
+      "generated": true,
+      "cell": "gf180mcu_fd_io__asig_5p0"
+    },
+    {
+      "pin_index": 79,
+      "pin_name": "VSS",
+      "top_pin_name": "D16_VSS",
+      "slot": "S16",
+      "instance": "S16",
+      "io_type": "ground",
+      "cell": "gf180mcu_fd_io__dvss",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "N",
+      "pre_flip_bbox_dbu": [
+        376000,
+        0,
+        391000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        376000,
+        0,
+        391000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 78,
+      "pin_name": "uart_rx_i",
+      "top_pin_name": "D16_uart_rx_i",
+      "slot": "S17",
+      "instance": "S17",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "N",
+      "pre_flip_bbox_dbu": [
+        396000,
+        0,
+        411000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        396000,
+        0,
+        411000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 77,
+      "pin_name": "clk_i",
+      "top_pin_name": "D16_clk_i",
+      "slot": "S18",
+      "instance": "S18",
+      "io_type": "input_schmitt",
+      "cell": "gf180mcu_fd_io__in_s",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "N",
+      "pre_flip_bbox_dbu": [
+        416000,
+        0,
+        431000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        416000,
+        0,
+        431000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 76,
+      "pin_name": "qspi_io_i[1]",
+      "top_pin_name": "D16_qspi_io_i[1]",
+      "slot": "S19",
+      "instance": "S19",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "N",
+      "pre_flip_bbox_dbu": [
+        436000,
+        0,
+        451000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        436000,
+        0,
+        451000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 75,
+      "pin_name": "qspi_io_i[0]",
+      "top_pin_name": "D16_qspi_io_i[0]",
+      "slot": "S20",
+      "instance": "S20",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "N",
+      "pre_flip_bbox_dbu": [
+        456000,
+        0,
+        471000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        456000,
+        0,
+        471000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 74,
+      "pin_name": "qspi_io_i[2]",
+      "top_pin_name": "D16_qspi_io_i[2]",
+      "slot": "S21",
+      "instance": "S21",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "N",
+      "pre_flip_bbox_dbu": [
+        476000,
+        0,
+        491000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        476000,
+        0,
+        491000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 73,
+      "pin_name": "qspi_io_i[3]",
+      "top_pin_name": "D16_qspi_io_i[3]",
+      "slot": "S22",
+      "instance": "S22",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "D16",
+      "quadrant": "SE",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "N",
+      "pre_flip_bbox_dbu": [
+        496000,
+        0,
+        511000,
+        70000
+      ],
+      "post_flip_bbox_dbu": [
+        496000,
+        0,
+        511000,
+        70000
+      ]
+    },
+    {
+      "pin_index": 51,
+      "pin_name": "addr[2]",
+      "top_pin_name": "E01_addr[2]",
+      "slot": "W01",
+      "instance": "W01",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FW",
+      "pre_flip_bbox_dbu": [
+        0,
+        76000,
+        70000,
+        91000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        76000,
+        70000,
+        91000
+      ]
+    },
+    {
+      "pin_index": 50,
+      "pin_name": "addr[1]",
+      "top_pin_name": "E01_addr[1]",
+      "slot": "W02",
+      "instance": "W02",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FW",
+      "pre_flip_bbox_dbu": [
+        0,
+        96000,
+        70000,
+        111000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        96000,
+        70000,
+        111000
+      ]
+    },
+    {
+      "pin_index": 49,
+      "pin_name": "addr[0]",
+      "top_pin_name": "E01_addr[0]",
+      "slot": "W03",
+      "instance": "W03",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FW",
+      "pre_flip_bbox_dbu": [
+        0,
+        116000,
+        70000,
+        131000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        116000,
+        70000,
+        131000
+      ]
+    },
+    {
+      "pin_index": 48,
+      "pin_name": "data[3]",
+      "top_pin_name": "E01_data[3]",
+      "slot": "W04",
+      "instance": "W04",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FW",
+      "pre_flip_bbox_dbu": [
+        0,
+        136000,
+        70000,
+        151000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        136000,
+        70000,
+        151000
+      ]
+    },
+    {
+      "pin_index": 47,
+      "pin_name": "data[2]",
+      "top_pin_name": "E01_data[2]",
+      "slot": "W05",
+      "instance": "W05",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FW",
+      "pre_flip_bbox_dbu": [
+        0,
+        156000,
+        70000,
+        171000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        156000,
+        70000,
+        171000
+      ]
+    },
+    {
+      "pin_index": 46,
+      "pin_name": "data[1]",
+      "top_pin_name": "E01_data[1]",
+      "slot": "W06",
+      "instance": "W06",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FW",
+      "pre_flip_bbox_dbu": [
+        0,
+        176000,
+        70000,
+        191000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        176000,
+        70000,
+        191000
+      ]
+    },
+    {
+      "pin_index": 45,
+      "pin_name": "data[0]",
+      "top_pin_name": "E01_data[0]",
+      "slot": "W07",
+      "instance": "W07",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FW",
+      "pre_flip_bbox_dbu": [
+        0,
+        196000,
+        70000,
+        211000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        196000,
+        70000,
+        211000
+      ]
+    },
+    {
+      "pin_index": 44,
+      "pin_name": "rst",
+      "top_pin_name": "E01_rst",
+      "slot": "W08",
+      "instance": "W08",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FW",
+      "pre_flip_bbox_dbu": [
+        0,
+        216000,
+        70000,
+        231000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        216000,
+        70000,
+        231000
+      ]
+    },
+    {
+      "pin_index": 43,
+      "pin_name": "clk",
+      "top_pin_name": "E01_clk",
+      "slot": "W09",
+      "instance": "W09",
+      "io_type": "input_schmitt",
+      "cell": "gf180mcu_fd_io__in_s",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FW",
+      "pre_flip_bbox_dbu": [
+        0,
+        236000,
+        70000,
+        251000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        236000,
+        70000,
+        251000
+      ]
+    },
+    {
+      "pin_index": 42,
+      "pin_name": "VSSD",
+      "top_pin_name": "E01_VSSD",
+      "slot": "W10",
+      "instance": "W10",
+      "io_type": "ground",
+      "cell": "gf180mcu_fd_io__dvss",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FW",
+      "pre_flip_bbox_dbu": [
+        0,
+        256000,
+        70000,
+        271000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        256000,
+        70000,
+        271000
+      ]
+    },
+    {
+      "pin_index": 41,
+      "pin_name": "VDDD",
+      "top_pin_name": "E01_VDDD",
+      "slot": "W11",
+      "instance": "W11",
+      "io_type": "power",
+      "cell": "gf180mcu_fd_io__dvdd",
+      "team_code": "E01",
+      "quadrant": "SW",
+      "template_flip": false,
+      "requested_flip": true,
+      "effective_flip": true,
+      "effective_orientation": "FLIP",
+      "def_orientation": "FW",
+      "pre_flip_bbox_dbu": [
+        0,
+        276000,
+        70000,
+        291000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        276000,
+        70000,
+        291000
+      ]
+    },
+    {
+      "pin_index": 0,
+      "pin_name": "VSS",
+      "top_pin_name": "A13_VSS",
+      "slot": "W12",
+      "instance": "W12",
+      "io_type": "ground",
+      "cell": "gf180mcu_fd_io__dvss",
+      "team_code": "A13",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "E",
+      "pre_flip_bbox_dbu": [
+        0,
+        281000,
+        70000,
+        296000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        281000,
+        70000,
+        296000
+      ]
+    },
+    {
+      "pin_index": 1,
+      "pin_name": "VDD",
+      "top_pin_name": "A13_VDD",
+      "slot": "W13",
+      "instance": "W13",
+      "io_type": "power",
+      "cell": "gf180mcu_fd_io__dvdd",
+      "team_code": "A13",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "E",
+      "pre_flip_bbox_dbu": [
+        0,
+        301000,
+        70000,
+        316000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        301000,
+        70000,
+        316000
+      ]
+    },
+    {
+      "pin_index": 2,
+      "pin_name": "CLK",
+      "top_pin_name": "A13_CLK",
+      "slot": "W14",
+      "instance": "W14",
+      "io_type": "input_schmitt",
+      "cell": "gf180mcu_fd_io__in_s",
+      "team_code": "A13",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "E",
+      "pre_flip_bbox_dbu": [
+        0,
+        321000,
+        70000,
+        336000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        321000,
+        70000,
+        336000
+      ]
+    },
+    {
+      "pin_index": 3,
+      "pin_name": "RST_N",
+      "top_pin_name": "A13_RST_N",
+      "slot": "W15",
+      "instance": "W15",
+      "io_type": "input_cmos",
+      "cell": "gf180mcu_fd_io__in_c",
+      "team_code": "A13",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "E",
+      "pre_flip_bbox_dbu": [
+        0,
+        341000,
+        70000,
+        356000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        341000,
+        70000,
+        356000
+      ]
+    },
+    {
+      "pin_index": 4,
+      "pin_name": "EOC",
+      "top_pin_name": "A13_EOC",
+      "slot": "W16",
+      "instance": "W16",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "A13",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "E",
+      "pre_flip_bbox_dbu": [
+        0,
+        361000,
+        70000,
+        376000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        361000,
+        70000,
+        376000
+      ]
+    },
+    {
+      "pin_index": 5,
+      "pin_name": "BIT_0",
+      "top_pin_name": "A13_BIT_0",
+      "slot": "W17",
+      "instance": "W17",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "A13",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "E",
+      "pre_flip_bbox_dbu": [
+        0,
+        381000,
+        70000,
+        396000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        381000,
+        70000,
+        396000
+      ]
+    },
+    {
+      "pin_index": 6,
+      "pin_name": "BIT_1",
+      "top_pin_name": "A13_BIT_1",
+      "slot": "W18",
+      "instance": "W18",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "A13",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "E",
+      "pre_flip_bbox_dbu": [
+        0,
+        401000,
+        70000,
+        416000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        401000,
+        70000,
+        416000
+      ]
+    },
+    {
+      "pin_index": 7,
+      "pin_name": "BIT_2",
+      "top_pin_name": "A13_BIT_2",
+      "slot": "W19",
+      "instance": "W19",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "A13",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "E",
+      "pre_flip_bbox_dbu": [
+        0,
+        421000,
+        70000,
+        436000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        421000,
+        70000,
+        436000
+      ]
+    },
+    {
+      "pin_index": 8,
+      "pin_name": "BIT_3",
+      "top_pin_name": "A13_BIT_3",
+      "slot": "W20",
+      "instance": "W20",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "A13",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "E",
+      "pre_flip_bbox_dbu": [
+        0,
+        441000,
+        70000,
+        456000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        441000,
+        70000,
+        456000
+      ]
+    },
+    {
+      "pin_index": 9,
+      "pin_name": "BIT_4",
+      "top_pin_name": "A13_BIT_4",
+      "slot": "W21",
+      "instance": "W21",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "A13",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "E",
+      "pre_flip_bbox_dbu": [
+        0,
+        461000,
+        70000,
+        476000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        461000,
+        70000,
+        476000
+      ]
+    },
+    {
+      "pin_index": 10,
+      "pin_name": "BIT_5",
+      "top_pin_name": "A13_BIT_5",
+      "slot": "W22",
+      "instance": "W22",
+      "io_type": "bidirectional",
+      "cell": "gf180mcu_fd_io__bi_t",
+      "team_code": "A13",
+      "quadrant": "NW",
+      "template_flip": false,
+      "requested_flip": false,
+      "effective_flip": false,
+      "effective_orientation": "NORMAL",
+      "def_orientation": "E",
+      "pre_flip_bbox_dbu": [
+        0,
+        481000,
+        70000,
+        496000
+      ],
+      "post_flip_bbox_dbu": [
+        0,
+        481000,
+        70000,
+        496000
+      ]
+    }
+  ],
+  "breaks": [
+    {
+      "team": "A13",
+      "before_slot": "W12",
+      "reason": "project_boundary"
+    },
+    {
+      "team": "A13",
+      "after_slot": "N03",
+      "reason": "project_boundary"
+    },
+    {
+      "team": "E03",
+      "before_slot": "N07",
+      "reason": "project_boundary"
+    },
+    {
+      "team": "E03",
+      "after_slot": "N13",
+      "reason": "project_boundary"
+    },
+    {
+      "team": "E02",
+      "before_slot": "E12",
+      "reason": "project_boundary"
+    },
+    {
+      "team": "E02",
+      "after_slot": "N14",
+      "reason": "project_boundary"
+    },
+    {
+      "team": "E01",
+      "before_slot": "S07",
+      "reason": "additional_power_ground_set"
+    },
+    {
+      "team": "E01",
+      "before_slot": "W11",
+      "reason": "project_boundary"
+    },
+    {
+      "team": "E01",
+      "after_slot": "S10",
+      "reason": "project_boundary"
+    },
+    {
+      "team": "D16",
+      "before_slot": "E11",
+      "reason": "project_boundary"
+    },
+    {
+      "team": "D16",
+      "after_slot": "S16",
+      "reason": "project_boundary"
+    }
+  ]
+}

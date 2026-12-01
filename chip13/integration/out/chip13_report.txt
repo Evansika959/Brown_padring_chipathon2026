@@ -1,0 +1,24 @@
+Chip: chip13   die 2935 x 2935 um   padring: OK (80 project pads, 11 break records, 80 pad orientations checked)
+
+[A13] A13  BV NW  pins 14/17  (team info.yaml)
+    block 605 x 1110 um at ['350', '1475', '955', '2585']
+    slots W12..N03   unused: N04, N05, N06
+    GDS (LAYOUT_FILE): adc_top size ['605.0', '1110.0'] -> OK
+[E03] E03  CV7 NW  pins 7/7  (pinlists/E03_info.yaml)
+    block 705 x 1110 um at ['965', '1475', '1670', '2585']
+    slots N07..N13
+    GDS (LAYOUT_FILE): E03 size ['705.0', '1110.0'] -> OK
+[E02] E02  A20 NE  pins 20/20  (team info.yaml)
+    block 905 x 1110 um at ['1680', '1475', '2585', '2585']
+    slots E12..N14
+    GDS (LAYOUT_FILE): dbs_afe_top size ['905.0', '1110.0'] -> OK
+[E01] E01  A SW  pins 21/22  (team info.yaml)
+    block 1110 x 1110 um at ['350', '350', '1460', '1460']
+    slots W11..S10   unused: S11
+    GDS (LAYOUT_FILE): snn_top size ['1110.0', '1110.0'] -> OK
+[D16] D16  A SE  pins 18/22  (pinlists/D16_info.yaml)
+    block 1110 x 1110 um at ['1475', '350', '2585', '1460']
+    slots E11..S16   unused: S15, S14, S13, S12
+    GDS (gds_override/D16.gds.gz): rot_top size ['1110.0', '1110.0'] -> OK
+
+Slots reserved by blocks: 88/88

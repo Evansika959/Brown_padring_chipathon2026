@@ -1,0 +1,102 @@
+{
+  "A13": {
+    "top_cell": "adc_top",
+    "top_cells": [
+      "adc_top"
+    ],
+    "dbu": 0.001,
+    "prboundary": [
+      0.0,
+      0.0,
+      605.0,
+      1110.0
+    ],
+    "bbox": [
+      0.0,
+      0.0,
+      605.0,
+      1110.0
+    ],
+    "has_subcells": true
+  },
+  "E03": {
+    "top_cell": "E03",
+    "top_cells": [
+      "E03"
+    ],
+    "dbu": 0.001,
+    "prboundary": [
+      0.0,
+      0.0,
+      705.0,
+      1110.0
+    ],
+    "bbox": [
+      0.0,
+      0.0,
+      705.0,
+      1110.0
+    ],
+    "has_subcells": true
+  },
+  "E02": {
+    "top_cell": "dbs_afe_top",
+    "top_cells": [
+      "dbs_afe_top"
+    ],
+    "dbu": 0.001,
+    "prboundary": [
+      0.0,
+      0.0,
+      905.0,
+      1110.0
+    ],
+    "bbox": [
+      0.0,
+      0.0,
+      905.0,
+      1110.0
+    ],
+    "has_subcells": true
+  },
+  "E01": {
+    "top_cell": "snn_top",
+    "top_cells": [
+      "snn_top"
+    ],
+    "dbu": 0.001,
+    "prboundary": [
+      0.0,
+      0.0,
+      1110.0,
+      1110.0
+    ],
+    "bbox": [
+      0.0,
+      0.0,
+      1110.0,
+      1110.0
+    ],
+    "has_subcells": true
+  },
+  "D16": {
+    "top_cell": "rot_top",
+    "top_cells": [
+      "rot_top"
+    ],
+    "dbu": 0.001,
+    "prboundary": [
+      0.0,
+      0.0,
+      1110.0,
+      1110.0
+    ],
+    "bbox": [
+      0.0,
+      0.0,
+      1110.0,
+      1110.0
+    ],
+    "has_subcells": true
+  }
+}

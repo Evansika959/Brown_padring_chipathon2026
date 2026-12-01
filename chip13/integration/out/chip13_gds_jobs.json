@@ -1,0 +1,24 @@
+{
+  "projects": [
+    {
+      "team": "A13",
+      "gds_path": "data/A13/adc_top/layout/adc_chip_top.gds"
+    },
+    {
+      "team": "E03",
+      "gds_path": "data/E03/build/gds/A01_topcell.gds"
+    },
+    {
+      "team": "E02",
+      "gds_path": "data/E02/gds/dbs_afe_top.gds"
+    },
+    {
+      "team": "E01",
+      "gds_path": "data/E01/gds/snn_top.gds"
+    },
+    {
+      "team": "D16",
+      "gds_path": "gds_override/D16.gds.gz"
+    }
+  ]
+}

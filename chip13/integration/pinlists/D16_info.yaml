@@ -1,0 +1,67 @@
+# Chip 13 pin list for D16: the pin order of the rot_top wrapper (chip13/d16_wrapper), which keeps the D16 macro unchanged.
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
+# Chipathon 2026: Project configuration
+# LICENSE: Apache License Version 2.0
+# http://www.apache.org/licenses/
+# ----- ------ ----- ----- ------ ----- ----- ------ -----
+
+# data will be pulled from main branch of the repo.
+# please be sure that the main branch contains the data you want to submit.
+# This file will be updated with more information later
+
+# ======================================================
+# Project metadata (used for documentation / review)
+# ======================================================
+project:
+  title: "Low-Power Root of Trust"   # Project title (e.g. "Simple CPU", "PLL", "ADC")
+  team: "D16 Silicon Bears"                      # Your Team name
+  discord: "ema01710"                   # Optional: Discord username (for support / communication)
+  description: "OpenTitan-derived mini Root-of-Trust: Ibex core + TL-UL crossbar + UART, secure boot with an ECDSA (secp160r1) key derived at runtime from a physical SRAM PUF"
+
+  gf_def_ready: false 
+  ws_def_ready: false
+  drc_ready: true
+  lvs_ready: true   
+
+  lvs_config: "lvs_config.json"
+  export_control: "docs/Export_Control_GF_Rev8.2.docx_revisedSignedByECO.pdf"   # Signed GF export control form
+
+# Pin order follows the pin order on the macro GDS (macro placed rotated 180 deg in a 1110x1110 wrapper).
+# Canonical slot (chip slot) in the comment; proposal 2026-11-28, not yet agreed with D16.
+pins:
+  - name: VDD
+    io_type: power   # W12 (chip E11)
+  - name: uart_tx_o
+    io_type: bidirectional   # W13 (chip E10)
+  - name: qspi_io_o[3]
+    io_type: bidirectional   # W14 (chip E09)
+  - name: qspi_io_o[2]
+    io_type: bidirectional   # W15 (chip E08)
+  - name: qspi_io_o[0]
+    io_type: bidirectional   # W16 (chip E07)
+  - name: uart_tx_en_o
+    io_type: bidirectional   # W17 (chip E06)
+  - name: qspi_io_o[1]
+    io_type: bidirectional   # W18 (chip E05)
+  - name: qspi_io_oe_o
+    io_type: bidirectional   # W19 (chip E04)
+  - name: qspi_cs_n_o
+    io_type: bidirectional   # W20 (chip E03)
+  - name: qspi_sclk_o
+    io_type: bidirectional   # W21 (chip E02)
+  - name: rst_ni
+    io_type: input_cmos   # W22 (chip E01)
+  - name: qspi_io_i[3]
+    io_type: bidirectional   # N01 (chip S22)
+  - name: qspi_io_i[2]
+    io_type: bidirectional   # N02 (chip S21)
+  - name: qspi_io_i[0]
+    io_type: bidirectional   # N03 (chip S20)
+  - name: qspi_io_i[1]
+    io_type: bidirectional   # N04 (chip S19)
+  - name: clk_i
+    io_type: input_schmitt   # N05 (chip S18)
+  - name: uart_rx_i
+    io_type: input_cmos   # N06 (chip S17)
+  - name: VSS
+    io_type: ground   # N07 (chip S16)

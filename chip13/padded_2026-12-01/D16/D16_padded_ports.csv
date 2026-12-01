@@ -1,0 +1,19 @@
+label,slot,chip_slot,cell,x,y,layer
+VDD,W12,E11,dvdd,-0.500,73.890,Metal2 36/10
+uart_tx_o_PAD,W13,E10,bi_t,-317.500,142.500,Metal5 81/10
+qspi_io_o[3]_PAD,W14,E09,bi_t,-317.500,242.500,Metal5 81/10
+qspi_io_o[2]_PAD,W15,E08,bi_t,-317.500,342.500,Metal5 81/10
+qspi_io_o[0]_PAD,W16,E07,bi_t,-317.500,442.500,Metal5 81/10
+uart_tx_en_o_PAD,W17,E06,bi_t,-317.500,542.500,Metal5 81/10
+qspi_io_o[1]_PAD,W18,E05,bi_t,-317.500,642.500,Metal5 81/10
+qspi_io_oe_o_PAD,W19,E04,bi_t,-317.500,742.500,Metal5 81/10
+qspi_cs_n_o_PAD,W20,E03,bi_t,-317.500,842.500,Metal5 81/10
+qspi_sclk_o_PAD,W21,E02,bi_t,-317.500,942.500,Metal5 81/10
+rst_ni_PAD,W22,E01,in_c,-317.500,1042.500,Metal5 81/10
+qspi_io_i[3]_PAD,N01,S22,bi_t,67.500,1427.500,Metal5 81/10
+qspi_io_i[2]_PAD,N02,S21,bi_t,167.500,1427.500,Metal5 81/10
+qspi_io_i[0]_PAD,N03,S20,bi_t,267.500,1427.500,Metal5 81/10
+qspi_io_i[1]_PAD,N04,S19,bi_t,367.500,1427.500,Metal5 81/10
+clk_i_PAD,N05,S18,in_s,467.500,1427.500,Metal5 81/10
+uart_rx_i_PAD,N06,S17,in_c,567.500,1427.500,Metal5 81/10
+VSS,N07,S16,dvss,698.890,1110.500,Metal2 36/10

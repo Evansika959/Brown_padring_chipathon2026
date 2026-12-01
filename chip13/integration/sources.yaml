@@ -1,0 +1,23 @@
+# Project sources for chip 13, pinned to the commits used for the current outputs (2026-12-01).
+# fetch_sources.py checks each one out into data/<TEAM>.
+#   pinlist      pin list used instead of the team's info.yaml (pinlists/)
+#   gds_override GDS used instead of the team's LAYOUT_FILE (gds_override/)
+projects:
+  A13:
+    repo: https://github.com/brubru6707/hungry-chippos-chipathon-2026.git
+    commit: 5024521dfc0231f6caf6628393cf88268b1b5435
+  E03:
+    repo: https://github.com/glennwang3/gf180-ble-tx
+    commit: 19fd693db691142040f20157ae31df250ec8b59c
+    pinlist: pinlists/E03_info.yaml        # 7 pins; v_ctrl goes to N06 by hand
+  E02:
+    repo: https://github.com/gabrielaportomachado/ENGN2912E_Project
+    commit: f0d37fb886d138f37099c334a99763b400a8c18b
+  E01:
+    repo: https://github.com/Latios1928/engn2912e-project
+    commit: 626109059f5eff76728f7416d0ae3b9ee213ac11
+  D16:
+    repo: https://github.com/alex-j-wang/low-power-RoT.git
+    commit: c2b56e0bc5b09479779c421b9b7114915e442529
+    pinlist: pinlists/D16_info.yaml        # pin order of the rot_top wrapper
+    gds_override: gds_override/D16.gds.gz  # -> ../../d16_wrapper/rot_top.gds.gz

@@ -1,0 +1,8 @@
+label,slot,chip_slot,cell,x,y,layer
+vss,N07,N07,dvss,83.890,1110.500,Metal2 36/10
+reset_n_PAD,N08,N08,in_c,152.500,1427.500,Metal5 81/10
+clk_PAD,N09,N09,in_s,252.500,1427.500,Metal5 81/10
+clk_fdbk_PAD,N10,N10,bi_t,352.500,1427.500,Metal5 81/10
+Tx_PAD,N11,N11,in_c,452.500,1427.500,Metal5 81/10
+ANT,N12,N12,asig_5p0,573.390,1110.500,Metal2 36/10
+vdd,N13,N13,dvdd,683.890,1110.500,Metal2 36/10

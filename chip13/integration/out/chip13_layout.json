@@ -1,0 +1,162 @@
+{
+  "chip": "chip13",
+  "diearea": [
+    "0",
+    "0",
+    "2935",
+    "2935"
+  ],
+  "padring_gds": "out/chip13_padring.gds",
+  "projects": [
+    {
+      "team": "A13",
+      "gds_path": "data/A13/adc_top/layout/adc_chip_top.gds",
+      "top_cell": "adc_top",
+      "variant": "BV",
+      "quadrant": "NW",
+      "origin": [
+        "350",
+        "1475"
+      ],
+      "block": [
+        "350",
+        "1475",
+        "955",
+        "2585"
+      ],
+      "gds_check": "OK",
+      "project_dir": "A13",
+      "pins": 14,
+      "slots": 17,
+      "pin_source": "team info.yaml",
+      "gds_source": "LAYOUT_FILE",
+      "pads_unreached": [],
+      "gds_box_local": [
+        0.0,
+        0.0,
+        605.0,
+        1110.0
+      ]
+    },
+    {
+      "team": "E03",
+      "gds_path": "data/E03/build/gds/A01_topcell.gds",
+      "top_cell": "E03",
+      "variant": "CV7",
+      "quadrant": "NW",
+      "origin": [
+        "965",
+        "1475"
+      ],
+      "block": [
+        "965",
+        "1475",
+        "1670",
+        "2585"
+      ],
+      "gds_check": "OK",
+      "project_dir": "E03",
+      "pins": 7,
+      "slots": 7,
+      "pin_source": "pinlists/E03_info.yaml",
+      "gds_source": "LAYOUT_FILE",
+      "pads_unreached": [],
+      "gds_box_local": [
+        0.0,
+        0.0,
+        705.0,
+        1110.0
+      ]
+    },
+    {
+      "team": "E02",
+      "gds_path": "data/E02/gds/dbs_afe_top.gds",
+      "top_cell": "dbs_afe_top",
+      "variant": "A20",
+      "quadrant": "NE",
+      "origin": [
+        "350",
+        "1475"
+      ],
+      "block": [
+        "1680",
+        "1475",
+        "2585",
+        "2585"
+      ],
+      "gds_check": "OK",
+      "project_dir": "E02",
+      "pins": 20,
+      "slots": 20,
+      "pin_source": "team info.yaml",
+      "gds_source": "LAYOUT_FILE",
+      "pads_unreached": [],
+      "gds_box_local": [
+        0.0,
+        0.0,
+        905.0,
+        1110.0
+      ]
+    },
+    {
+      "team": "E01",
+      "gds_path": "data/E01/gds/snn_top.gds",
+      "top_cell": "snn_top",
+      "variant": "A",
+      "quadrant": "SW",
+      "origin": [
+        "350",
+        "1475"
+      ],
+      "block": [
+        "350",
+        "350",
+        "1460",
+        "1460"
+      ],
+      "gds_check": "OK",
+      "project_dir": "E01",
+      "pins": 21,
+      "slots": 22,
+      "pin_source": "team info.yaml",
+      "gds_source": "LAYOUT_FILE",
+      "pads_unreached": [],
+      "gds_box_local": [
+        0.0,
+        0.0,
+        1110.0,
+        1110.0
+      ]
+    },
+    {
+      "team": "D16",
+      "gds_path": "gds_override/D16.gds.gz",
+      "top_cell": "rot_top",
+      "variant": "A",
+      "quadrant": "SE",
+      "origin": [
+        "350",
+        "1475"
+      ],
+      "block": [
+        "1475",
+        "350",
+        "2585",
+        "1460"
+      ],
+      "gds_check": "OK",
+      "project_dir": "D16",
+      "pins": 18,
+      "slots": 22,
+      "pin_source": "pinlists/D16_info.yaml",
+      "gds_source": "gds_override/D16.gds.gz",
+      "pads_unreached": [],
+      "gds_box_local": [
+        0.0,
+        0.0,
+        1110.0,
+        1110.0
+      ]
+    }
+  ]
+}
