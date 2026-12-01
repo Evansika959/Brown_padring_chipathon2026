@@ -1,0 +1,87 @@
+slot  project_pin   cell      terminal  kind     wanted (Metal2, 1 um deep)  current label [layer/purpose]    Metal2 at wanted rect  rects
+W12   VDDD          dvdd      DVDD      power    W y 6.36-78.64              (1098.24,554.68) inside [46/10]  -                      6
+W13   VSSD          dvss      DVSS      power    W y 106.36-178.64           (1101.54,554.68) inside [46/10]  -                      6
+W14   clk_PU        in_s      PU        control  W y 273.65-274.04           NONE                             -                      1
+W14   clk_PD        in_s      PD        control  W y 269.29-269.67           NONE                             -                      1
+W14   clk           in_s      Y         signal   W y 208.76-209.14           (0.28,970.20) inside [42/10]     -                      1
+W15   rst_PU        in_c      PU        control  W y 373.65-374.04           NONE                             -                      1
+W15   rst_PD        in_c      PD        control  W y 369.29-369.67           NONE                             -                      1
+W15   rst           in_c      Y         signal   W y 308.76-309.14           (263.48,1109.72) inside [36/10]  -                      1
+W16   data_PU[0]    in_c      PU        control  W y 473.65-474.04           NONE                             -                      1
+W16   data_PD[0]    in_c      PD        control  W y 469.29-469.67           NONE                             -                      1
+W16   data[0]       in_c      Y         signal   W y 408.76-409.14           (0.28,881.72) inside [42/10]     -                      1
+W17   data_PU[1]    in_c      PU        control  W y 573.65-574.03           NONE                             -                      1
+W17   data_PD[1]    in_c      PD        control  W y 569.29-569.67           NONE                             -                      1
+W17   data[1]       in_c      Y         signal   W y 508.76-509.14           (0.28,869.40) inside [42/10]     -                      1
+W18   data_PU[2]    in_c      PU        control  W y 673.65-674.03           NONE                             -                      1
+W18   data_PD[2]    in_c      PD        control  W y 669.29-669.67           NONE                             -                      1
+W18   data[2]       in_c      Y         signal   W y 608.76-609.14           (0.28,880.60) inside [42/10]     -                      1
+W19   data_PU[3]    in_c      PU        control  W y 773.65-774.03           NONE                             -                      1
+W19   data_PD[3]    in_c      PD        control  W y 769.29-769.67           NONE                             -                      1
+W19   data[3]       in_c      Y         signal   W y 708.76-709.14           (257.88,1109.72) inside [36/10]  -                      1
+W20   addr_PU[0]    in_c      PU        control  W y 873.65-874.03           NONE                             -                      1
+W20   addr_PD[0]    in_c      PD        control  W y 869.29-869.67           NONE                             -                      1
+W20   addr[0]       in_c      Y         signal   W y 808.76-809.14           (0.28,883.96) inside [42/10]     -                      1
+W21   addr_PU[1]    in_c      PU        control  W y 973.65-974.03           NONE                             -                      1
+W21   addr_PD[1]    in_c      PD        control  W y 969.29-969.67           NONE                             -                      1
+W21   addr[1]       in_c      Y         signal   W y 908.76-909.14           (0.28,882.84) inside [42/10]     -                      1
+W22   addr_PU[2]    in_c      PU        control  W y 1073.65-1074.04         NONE                             -                      1
+W22   addr_PD[2]    in_c      PD        control  W y 1069.29-1069.67         NONE                             -                      1
+W22   addr[2]       in_c      Y         signal   W y 1008.76-1009.14         (0.28,878.36) inside [42/10]     -                      1
+N01   addr_PU[3]    in_c      PU        control  N x 98.66-99.03             NONE                             -                      1
+N01   addr_PD[3]    in_c      PD        control  N x 94.29-94.67             NONE                             -                      1
+N01   addr[3]       in_c      Y         signal   N x 33.76-34.14             (0.28,877.24) inside [42/10]     -                      1
+N02   out_CS[0]     bi_t      CS        control  N x 201.26-201.64           NONE                             -                      1
+N02   out_SL[0]     bi_t      SL        control  N x 135.95-136.33           NONE                             -                      1
+N02   out_IE[0]     bi_t      IE        control  N x 193.24-193.62           NONE                             -                      1
+N02   out_OE[0]     bi_t      OE        control  N x 134.49-134.87           NONE                             -                      1
+N02   out_PU[0]     bi_t      PU        control  N x 198.66-199.03           NONE                             -                      1
+N02   out_PD[0]     bi_t      PD        control  N x 194.29-194.67           NONE                             -                      1
+N02   out_OUT[0]    bi_t      A         signal   N x 135.22-135.60           NONE                             -                      1
+N02   out_PDRV0[0]  bi_t      PDRV0     control  N x 197.51-197.89           NONE                             -                      1
+N02   out_PDRV1[0]  bi_t      PDRV1     control  N x 196.80-197.18           NONE                             -                      1
+N02   out_IN[0]     bi_t      Y         signal   N x 133.76-134.14           NONE                             -                      1
+N03   out_CS[1]     bi_t      CS        control  N x 301.26-301.64           NONE                             -                      1
+N03   out_SL[1]     bi_t      SL        control  N x 235.95-236.33           NONE                             -                      1
+N03   out_IE[1]     bi_t      IE        control  N x 293.24-293.62           NONE                             -                      1
+N03   out_OE[1]     bi_t      OE        control  N x 234.49-234.87           NONE                             -                      1
+N03   out_PU[1]     bi_t      PU        control  N x 298.65-299.04           NONE                             -                      1
+N03   out_PD[1]     bi_t      PD        control  N x 294.29-294.67           NONE                             -                      1
+N03   out_OUT[1]    bi_t      A         signal   N x 235.22-235.60           NONE                             -                      1
+N03   out_PDRV0[1]  bi_t      PDRV0     control  N x 297.51-297.89           NONE                             -                      1
+N03   out_PDRV1[1]  bi_t      PDRV1     control  N x 296.80-297.18           NONE                             -                      1
+N03   out_IN[1]     bi_t      Y         signal   N x 233.76-234.14           NONE                             -                      1
+N04   out_CS[2]     bi_t      CS        control  N x 401.26-401.64           NONE                             -                      1
+N04   out_SL[2]     bi_t      SL        control  N x 335.95-336.33           NONE                             -                      1
+N04   out_IE[2]     bi_t      IE        control  N x 393.24-393.62           NONE                             -                      1
+N04   out_OE[2]     bi_t      OE        control  N x 334.49-334.87           NONE                             -                      1
+N04   out_PU[2]     bi_t      PU        control  N x 398.65-399.04           NONE                             -                      1
+N04   out_PD[2]     bi_t      PD        control  N x 394.29-394.67           NONE                             -                      1
+N04   out_OUT[2]    bi_t      A         signal   N x 335.22-335.60           NONE                             -                      1
+N04   out_PDRV0[2]  bi_t      PDRV0     control  N x 397.51-397.89           NONE                             -                      1
+N04   out_PDRV1[2]  bi_t      PDRV1     control  N x 396.80-397.18           NONE                             -                      1
+N04   out_IN[2]     bi_t      Y         signal   N x 333.76-334.14           NONE                             -                      1
+N05   out_CS[3]     bi_t      CS        control  N x 501.26-501.64           NONE                             -                      1
+N05   out_SL[3]     bi_t      SL        control  N x 435.95-436.33           NONE                             -                      1
+N05   out_IE[3]     bi_t      IE        control  N x 493.24-493.62           NONE                             -                      1
+N05   out_OE[3]     bi_t      OE        control  N x 434.49-434.87           NONE                             -                      1
+N05   out_PU[3]     bi_t      PU        control  N x 498.65-499.04           NONE                             -                      1
+N05   out_PD[3]     bi_t      PD        control  N x 494.29-494.67           NONE                             -                      1
+N05   out_OUT[3]    bi_t      A         signal   N x 435.22-435.60           NONE                             -                      1
+N05   out_PDRV0[3]  bi_t      PDRV0     control  N x 497.51-497.89           NONE                             -                      1
+N05   out_PDRV1[3]  bi_t      PDRV1     control  N x 496.80-497.18           NONE                             -                      1
+N05   out_IN[3]     bi_t      Y         signal   N x 433.76-434.14           NONE                             -                      1
+N06   out_CS[4]     bi_t      CS        control  N x 601.26-601.64           NONE                             -                      1
+N06   out_SL[4]     bi_t      SL        control  N x 535.95-536.33           NONE                             -                      1
+N06   out_IE[4]     bi_t      IE        control  N x 593.24-593.62           NONE                             -                      1
+N06   out_OE[4]     bi_t      OE        control  N x 534.49-534.87           NONE                             -                      1
+N06   out_PU[4]     bi_t      PU        control  N x 598.65-599.03           NONE                             -                      1
+N06   out_PD[4]     bi_t      PD        control  N x 594.29-594.67           NONE                             -                      1
+N06   out_OUT[4]    bi_t      A         signal   N x 535.22-535.60           NONE                             -                      1
+N06   out_PDRV0[4]  bi_t      PDRV0     control  N x 597.51-597.89           NONE                             -                      1
+N06   out_PDRV1[4]  bi_t      PDRV1     control  N x 596.80-597.18           NONE                             -                      1
+N06   out_IN[4]     bi_t      Y         signal   N x 533.76-534.14           NONE                             -                      1
+N07   VDDA          dvdd      DVDD      power    N x 631.36-703.64           (951.24,554.68) inside [46/10]   -                      6
+N08   VSSA          dvss      DVSS      power    N x 731.36-803.64           (954.54,554.68) inside [46/10]   M2@pad                 6
+N09   Imon          asig_5p0  ASIG5V    signal   N x 845.34-889.66           (754.04,1109.72) inside [36/10]  -                      8
+N10   VT            asig_5p0  ASIG5V    signal   N x 945.34-989.66           (739.48,1109.72) inside [36/10]  -                      8

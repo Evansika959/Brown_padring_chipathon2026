@@ -1,0 +1,23 @@
+slot  project_pin     cell      terminal  kind     wanted (Metal2, 1 um deep)  current label [layer/purpose]    Metal2 at wanted rect  rects
+N07   vss             dvss      DVSS      power    N x 16.36-88.64             (59.27,1109.70) inside [36/10]   M2@pad                 6
+N08   reset_n_PU      in_c      PU        control  N x 183.66-184.03           (183.84,1109.70) inside [36/10]  M2@pad                 1
+N08   reset_n_PD      in_c      PD        control  N x 179.29-179.67           (179.48,1109.70) inside [36/10]  M2@pad                 1
+N08   reset_n         in_c      Y         signal   N x 118.76-119.14           (118.95,1109.70) inside [36/10]  M2@pad                 1
+N09   clk_PU          in_s      PU        control  N x 283.65-284.04           (283.85,1109.70) inside [36/10]  M2@pad                 1
+N09   clk_PD          in_s      PD        control  N x 279.29-279.67           (279.48,1109.70) inside [36/10]  M2@pad                 1
+N09   clk             in_s      Y         signal   N x 218.76-219.14           (218.95,1109.70) inside [36/10]  M2@pad                 1
+N10   clk_fdbk_CS     bi_t      CS        control  N x 386.26-386.64           (386.45,1109.70) inside [36/10]  M2@pad                 1
+N10   clk_fdbk_SL     bi_t      SL        control  N x 320.95-321.33           (321.14,1109.70) inside [36/10]  M2@pad                 1
+N10   clk_fdbk_IE     bi_t      IE        control  N x 378.24-378.62           (378.43,1109.70) inside [36/10]  M2@pad                 1
+N10   clk_fdbk_OE     bi_t      OE        control  N x 319.49-319.87           (319.68,1109.70) inside [36/10]  M2@pad                 1
+N10   clk_fdbk_PU     bi_t      PU        control  N x 383.65-384.04           (383.85,1109.70) inside [36/10]  M2@pad                 1
+N10   clk_fdbk_PD     bi_t      PD        control  N x 379.29-379.67           (379.48,1109.70) inside [36/10]  M2@pad                 1
+N10   clk_fdbk_OUT    bi_t      A         signal   N x 320.22-320.60           (320.41,1109.70) inside [36/10]  M2@pad                 1
+N10   clk_fdbk_PDRV0  bi_t      PDRV0     control  N x 382.51-382.89           (382.70,1109.70) inside [36/10]  M2@pad                 1
+N10   clk_fdbk_PDRV1  bi_t      PDRV1     control  N x 381.80-382.18           (381.99,1109.70) inside [36/10]  M2@pad                 1
+N10   clk_fdbk_IN     bi_t      Y         signal   N x 318.76-319.14           (318.95,1109.70) inside [36/10]  M2@pad                 1
+N11   Tx_PU           in_c      PU        control  N x 483.65-484.04           (483.85,1109.70) inside [36/10]  M2@pad                 1
+N11   Tx_PD           in_c      PD        control  N x 479.29-479.67           (479.48,1109.70) inside [36/10]  M2@pad                 1
+N11   Tx              in_c      Y         signal   N x 418.76-419.14           (418.95,1109.70) inside [36/10]  M2@pad                 1
+N12   ANT             asig_5p0  ASIG5V    signal   N x 530.34-574.66           (555.75,1109.70) inside [36/10]  M2@pad                 8
+N13   vdd             dvdd      DVDD      power    N x 616.36-688.64           (659.26,1109.70) inside [36/10]  M2@pad                 6
