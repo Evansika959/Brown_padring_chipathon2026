@@ -1,0 +1,877 @@
+spec_blob_sha: 7398a4da36e4d6ad9f9b76c06813b073c9c0ed2f
+source_mapping: E03_CV7_pad_map.yaml
+source_padring_def: E03_CV7_padring.def
+variant: CV7
+origin_microns:
+- '965'
+- '1475'
+origin_dbu:
+- 193000
+- 295000
+size_microns:
+- '705'
+- '1110'
+diearea_dbu:
+- 0
+- 0
+- 141000
+- 222000
+usable_area: 782550
+blockages: []
+metal2_blockages: []
+routing_blockage_layers:
+- Metal1
+- Metal2
+- Metal3
+- Metal4
+- Metal5
+pins:
+- user_pin_name: vss
+  default_project_pin: vss
+  project_pin: vss
+  cell_terminal: DVSS
+  padring_instance: N07
+  physical_pad_slot: N07
+  cell: gf180mcu_fd_io__dvss
+  direction: INOUT
+  use: GROUND
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 208828
+    - 517000
+    - 210728
+    - 517200
+    extended_top_level:
+    - 208828
+    - 516800
+    - 210728
+    - 517000
+    translated_user:
+    - 15828
+    - 221800
+    - 17728
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 206198
+    - 517000
+    - 208248
+    - 517200
+    extended_top_level:
+    - 206198
+    - 516800
+    - 208248
+    - 517000
+    translated_user:
+    - 13198
+    - 221800
+    - 15248
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 203828
+    - 517000
+    - 205878
+    - 517200
+    extended_top_level:
+    - 203828
+    - 516800
+    - 205878
+    - 517000
+    translated_user:
+    - 10828
+    - 221800
+    - 12878
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 201122
+    - 517000
+    - 203172
+    - 517200
+    extended_top_level:
+    - 201122
+    - 516800
+    - 203172
+    - 517000
+    translated_user:
+    - 8122
+    - 221800
+    - 10172
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 198752
+    - 517000
+    - 200802
+    - 517200
+    extended_top_level:
+    - 198752
+    - 516800
+    - 200802
+    - 517000
+    translated_user:
+    - 5752
+    - 221800
+    - 7802
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 196272
+    - 517000
+    - 198172
+    - 517200
+    extended_top_level:
+    - 196272
+    - 516800
+    - 198172
+    - 517000
+    translated_user:
+    - 3272
+    - 221800
+    - 5172
+    - 222000
+- user_pin_name: reset_n
+  default_project_pin: reset_n_PU
+  project_pin: reset_n_PU
+  cell_terminal: PU
+  padring_instance: N08
+  physical_pad_slot: N08
+  cell: gf180mcu_fd_io__in_c
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 229731
+    - 517000
+    - 229807
+    - 520946
+    extended_top_level:
+    - 229731
+    - 516800
+    - 229807
+    - 517000
+    translated_user:
+    - 36731
+    - 221800
+    - 36807
+    - 222000
+- user_pin_name: reset_n
+  default_project_pin: reset_n_PD
+  project_pin: reset_n_PD
+  cell_terminal: PD
+  padring_instance: N08
+  physical_pad_slot: N08
+  cell: gf180mcu_fd_io__in_c
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 228858
+    - 517000
+    - 228934
+    - 521010
+    extended_top_level:
+    - 228858
+    - 516800
+    - 228934
+    - 517000
+    translated_user:
+    - 35858
+    - 221800
+    - 35934
+    - 222000
+- user_pin_name: reset_n
+  default_project_pin: reset_n
+  project_pin: reset_n
+  cell_terminal: Y
+  padring_instance: N08
+  physical_pad_slot: N08
+  cell: gf180mcu_fd_io__in_c
+  direction: INPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 216752
+    - 517000
+    - 216828
+    - 523050
+    extended_top_level:
+    - 216752
+    - 516800
+    - 216828
+    - 517000
+    translated_user:
+    - 23752
+    - 221800
+    - 23828
+    - 222000
+- user_pin_name: clk
+  default_project_pin: clk_PU
+  project_pin: clk_PU
+  cell_terminal: PU
+  padring_instance: N09
+  physical_pad_slot: N09
+  cell: gf180mcu_fd_io__in_s
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 249731
+    - 517000
+    - 249807
+    - 520946
+    extended_top_level:
+    - 249731
+    - 516800
+    - 249807
+    - 517000
+    translated_user:
+    - 56731
+    - 221800
+    - 56807
+    - 222000
+- user_pin_name: clk
+  default_project_pin: clk_PD
+  project_pin: clk_PD
+  cell_terminal: PD
+  padring_instance: N09
+  physical_pad_slot: N09
+  cell: gf180mcu_fd_io__in_s
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 248858
+    - 517000
+    - 248934
+    - 521010
+    extended_top_level:
+    - 248858
+    - 516800
+    - 248934
+    - 517000
+    translated_user:
+    - 55858
+    - 221800
+    - 55934
+    - 222000
+- user_pin_name: clk
+  default_project_pin: clk
+  project_pin: clk
+  cell_terminal: Y
+  padring_instance: N09
+  physical_pad_slot: N09
+  cell: gf180mcu_fd_io__in_s
+  direction: INPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 236752
+    - 517000
+    - 236828
+    - 523050
+    extended_top_level:
+    - 236752
+    - 516800
+    - 236828
+    - 517000
+    translated_user:
+    - 43752
+    - 221800
+    - 43828
+    - 222000
+- user_pin_name: clk_fdbk
+  default_project_pin: clk_fdbk_CS
+  project_pin: clk_fdbk_CS
+  cell_terminal: CS
+  padring_instance: N10
+  physical_pad_slot: N10
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 270252
+    - 517000
+    - 270328
+    - 521291
+    extended_top_level:
+    - 270252
+    - 516800
+    - 270328
+    - 517000
+    translated_user:
+    - 77252
+    - 221800
+    - 77328
+    - 222000
+- user_pin_name: clk_fdbk
+  default_project_pin: clk_fdbk_SL
+  project_pin: clk_fdbk_SL
+  cell_terminal: SL
+  padring_instance: N10
+  physical_pad_slot: N10
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 257190
+    - 517000
+    - 257266
+    - 533972
+    extended_top_level:
+    - 257190
+    - 516800
+    - 257266
+    - 517000
+    translated_user:
+    - 64190
+    - 221800
+    - 64266
+    - 222000
+- user_pin_name: clk_fdbk
+  default_project_pin: clk_fdbk_IE
+  project_pin: clk_fdbk_IE
+  cell_terminal: IE
+  padring_instance: N10
+  physical_pad_slot: N10
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 268647
+    - 517000
+    - 268723
+    - 520016
+    extended_top_level:
+    - 268647
+    - 516800
+    - 268723
+    - 517000
+    translated_user:
+    - 75647
+    - 221800
+    - 75723
+    - 222000
+- user_pin_name: clk_fdbk
+  default_project_pin: clk_fdbk_OE
+  project_pin: clk_fdbk_OE
+  cell_terminal: OE
+  padring_instance: N10
+  physical_pad_slot: N10
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 256898
+    - 517000
+    - 256974
+    - 533732
+    extended_top_level:
+    - 256898
+    - 516800
+    - 256974
+    - 517000
+    translated_user:
+    - 63898
+    - 221800
+    - 63974
+    - 222000
+- user_pin_name: clk_fdbk
+  default_project_pin: clk_fdbk_PU
+  project_pin: clk_fdbk_PU
+  cell_terminal: PU
+  padring_instance: N10
+  physical_pad_slot: N10
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 269731
+    - 517000
+    - 269807
+    - 520916
+    extended_top_level:
+    - 269731
+    - 516800
+    - 269807
+    - 517000
+    translated_user:
+    - 76731
+    - 221800
+    - 76807
+    - 222000
+- user_pin_name: clk_fdbk
+  default_project_pin: clk_fdbk_PD
+  project_pin: clk_fdbk_PD
+  cell_terminal: PD
+  padring_instance: N10
+  physical_pad_slot: N10
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 268858
+    - 517000
+    - 268934
+    - 520980
+    extended_top_level:
+    - 268858
+    - 516800
+    - 268934
+    - 517000
+    translated_user:
+    - 75858
+    - 221800
+    - 75934
+    - 222000
+- user_pin_name: clk_fdbk
+  default_project_pin: clk_fdbk_OUT
+  project_pin: clk_fdbk_OUT
+  cell_terminal: A
+  padring_instance: N10
+  physical_pad_slot: N10
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 257044
+    - 517000
+    - 257120
+    - 534108
+    extended_top_level:
+    - 257044
+    - 516800
+    - 257120
+    - 517000
+    translated_user:
+    - 64044
+    - 221800
+    - 64120
+    - 222000
+- user_pin_name: clk_fdbk
+  default_project_pin: clk_fdbk_PDRV0
+  project_pin: clk_fdbk_PDRV0
+  cell_terminal: PDRV0
+  padring_instance: N10
+  physical_pad_slot: N10
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 269502
+    - 517000
+    - 269578
+    - 534067
+    extended_top_level:
+    - 269502
+    - 516800
+    - 269578
+    - 517000
+    translated_user:
+    - 76502
+    - 221800
+    - 76578
+    - 222000
+- user_pin_name: clk_fdbk
+  default_project_pin: clk_fdbk_PDRV1
+  project_pin: clk_fdbk_PDRV1
+  cell_terminal: PDRV1
+  padring_instance: N10
+  physical_pad_slot: N10
+  cell: gf180mcu_fd_io__bi_t
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 269360
+    - 517000
+    - 269436
+    - 534002
+    extended_top_level:
+    - 269360
+    - 516800
+    - 269436
+    - 517000
+    translated_user:
+    - 76360
+    - 221800
+    - 76436
+    - 222000
+- user_pin_name: clk_fdbk
+  default_project_pin: clk_fdbk_IN
+  project_pin: clk_fdbk_IN
+  cell_terminal: Y
+  padring_instance: N10
+  physical_pad_slot: N10
+  cell: gf180mcu_fd_io__bi_t
+  direction: INPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 256752
+    - 517000
+    - 256828
+    - 523020
+    extended_top_level:
+    - 256752
+    - 516800
+    - 256828
+    - 517000
+    translated_user:
+    - 63752
+    - 221800
+    - 63828
+    - 222000
+- user_pin_name: Tx
+  default_project_pin: Tx_PU
+  project_pin: Tx_PU
+  cell_terminal: PU
+  padring_instance: N11
+  physical_pad_slot: N11
+  cell: gf180mcu_fd_io__in_c
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 289731
+    - 517000
+    - 289807
+    - 520946
+    extended_top_level:
+    - 289731
+    - 516800
+    - 289807
+    - 517000
+    translated_user:
+    - 96731
+    - 221800
+    - 96807
+    - 222000
+- user_pin_name: Tx
+  default_project_pin: Tx_PD
+  project_pin: Tx_PD
+  cell_terminal: PD
+  padring_instance: N11
+  physical_pad_slot: N11
+  cell: gf180mcu_fd_io__in_c
+  direction: OUTPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 288858
+    - 517000
+    - 288934
+    - 521010
+    extended_top_level:
+    - 288858
+    - 516800
+    - 288934
+    - 517000
+    translated_user:
+    - 95858
+    - 221800
+    - 95934
+    - 222000
+- user_pin_name: Tx
+  default_project_pin: Tx
+  project_pin: Tx
+  cell_terminal: Y
+  padring_instance: N11
+  physical_pad_slot: N11
+  cell: gf180mcu_fd_io__in_c
+  direction: INPUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 276752
+    - 517000
+    - 276828
+    - 523050
+    extended_top_level:
+    - 276752
+    - 516800
+    - 276828
+    - 517000
+    translated_user:
+    - 83752
+    - 221800
+    - 83828
+    - 222000
+- user_pin_name: ANT
+  default_project_pin: ANT
+  project_pin: ANT
+  cell_terminal: ASIG5V
+  padring_instance: N12
+  physical_pad_slot: N12
+  cell: gf180mcu_fd_io__asig_5p0
+  direction: INOUT
+  use: SIGNAL
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 307424
+    - 517000
+    - 307932
+    - 560126
+    extended_top_level:
+    - 307424
+    - 516800
+    - 307932
+    - 517000
+    translated_user:
+    - 114424
+    - 221800
+    - 114932
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 306288
+    - 517000
+    - 306796
+    - 560126
+    extended_top_level:
+    - 306288
+    - 516800
+    - 306796
+    - 517000
+    translated_user:
+    - 113288
+    - 221800
+    - 113796
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 305152
+    - 517000
+    - 305660
+    - 560126
+    extended_top_level:
+    - 305152
+    - 516800
+    - 305660
+    - 517000
+    translated_user:
+    - 112152
+    - 221800
+    - 112660
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 304016
+    - 517000
+    - 304524
+    - 560126
+    extended_top_level:
+    - 304016
+    - 516800
+    - 304524
+    - 517000
+    translated_user:
+    - 111016
+    - 221800
+    - 111524
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 302476
+    - 517000
+    - 302984
+    - 560126
+    extended_top_level:
+    - 302476
+    - 516800
+    - 302984
+    - 517000
+    translated_user:
+    - 109476
+    - 221800
+    - 109984
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 301340
+    - 517000
+    - 301848
+    - 560126
+    extended_top_level:
+    - 301340
+    - 516800
+    - 301848
+    - 517000
+    translated_user:
+    - 108340
+    - 221800
+    - 108848
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 300204
+    - 517000
+    - 300712
+    - 560126
+    extended_top_level:
+    - 300204
+    - 516800
+    - 300712
+    - 517000
+    translated_user:
+    - 107204
+    - 221800
+    - 107712
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 299068
+    - 517000
+    - 299576
+    - 560126
+    extended_top_level:
+    - 299068
+    - 516800
+    - 299576
+    - 517000
+    translated_user:
+    - 106068
+    - 221800
+    - 106576
+    - 222000
+- user_pin_name: vdd
+  default_project_pin: vdd
+  project_pin: vdd
+  cell_terminal: DVDD
+  padring_instance: N13
+  physical_pad_slot: N13
+  cell: gf180mcu_fd_io__dvdd
+  direction: INOUT
+  use: POWER
+  rectangles:
+  - routing_layer: Metal2
+    top_level:
+    - 328828
+    - 517000
+    - 330728
+    - 517931
+    extended_top_level:
+    - 328828
+    - 516800
+    - 330728
+    - 517000
+    translated_user:
+    - 135828
+    - 221800
+    - 137728
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 326198
+    - 517000
+    - 328248
+    - 517931
+    extended_top_level:
+    - 326198
+    - 516800
+    - 328248
+    - 517000
+    translated_user:
+    - 133198
+    - 221800
+    - 135248
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 323828
+    - 517000
+    - 325878
+    - 517931
+    extended_top_level:
+    - 323828
+    - 516800
+    - 325878
+    - 517000
+    translated_user:
+    - 130828
+    - 221800
+    - 132878
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 321122
+    - 517000
+    - 323172
+    - 517931
+    extended_top_level:
+    - 321122
+    - 516800
+    - 323172
+    - 517000
+    translated_user:
+    - 128122
+    - 221800
+    - 130172
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 318752
+    - 517000
+    - 320802
+    - 517931
+    extended_top_level:
+    - 318752
+    - 516800
+    - 320802
+    - 517000
+    translated_user:
+    - 125752
+    - 221800
+    - 127802
+    - 222000
+  - routing_layer: Metal2
+    top_level:
+    - 316272
+    - 517000
+    - 318172
+    - 517931
+    extended_top_level:
+    - 316272
+    - 516800
+    - 318172
+    - 517000
+    translated_user:
+    - 123272
+    - 221800
+    - 125172
+    - 222000
+project_gds_size:
+  width_microns: 705
+  height_microns: 1110
+  block_type: unknown
+participant_pin_count: 7
