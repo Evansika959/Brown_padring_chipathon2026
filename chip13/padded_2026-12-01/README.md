@@ -82,6 +82,11 @@ The pad ring here was built from the organizer's padring tool and checks; see `.
    of its netlist on purpose. If the DC operating point of the whole block is slow to converge
    (floating nodes in filler or tie cells), `rshunt` helps, or start the transient with `uic`
    and ramp the supply.
+
+   Ramp the supply slowly. Each dvdd and dvss pad has an RC-triggered ESD clamp between the
+   rails. With a 100 ns ramp from 0 V the clamp turns on and draws about 1.8 A per pad for
+   microseconds. With a 10 us ramp it draws about 0.6 nA (pad-only test, typical). Start from
+   a DC operating point, or ramp over 10 us or more before you look at anything.
 3. Drive the ports of `<TEAM>_padded`, which are the bond pads: supply on the power pad,
    stimulus on the `<pin>_PAD` nodes, your source models on the analog pins, a load on output
    pads. Optionally add a bond wire and package per pin (for example 2-5 nH and 1-2 pF) and say
@@ -110,6 +115,13 @@ instance of its PDK subcircuit. Magic reports 48 "Illegal overlap between mimcap
 in E02's own MIM cells (`cin_blk`, `cf1`, `ct`, ...). That is the MIM attachment E02's
 `flow.py pex` corrects, so use your flow for the core. There were no errors at the pad
 interface.
+
+The extracted netlist then ran in ngspice-45 (typical, 27 C) with the models above: a 600 ns
+transient from `uic`, supply ramped 0 to 3.3 V in 100 ns, `RSTN_PAD` stepped at 300 ns (39 min).
+The reset reached `dbs_afe_top` through the in_s pad: its `RSTN` pin went from 0.01 V to 3.22 V.
+The supply drew 3.66 A after the ramp: the two pad clamps (dvdd and dvss, 1.83 A each, the same
+as a pad-only test with that ramp). So both supply pads are connected, but the ramp was too
+fast, and the timing from this run is not a result.
 
 ## E01
 
